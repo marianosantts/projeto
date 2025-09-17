@@ -1,0 +1,73 @@
+.usuario-list {
+  overflow-x: auto;
+}
+
+.table-info {
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  text-align: left;
+}
+
+.table-info p {
+  margin: 0;
+  color: #495057;
+}
+
+.usuarios-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.usuarios-table th,
+.usuarios-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.usuarios-table th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+  color: #333;
+}
+
+.usuarios-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+.usuarios-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.usuarios-table tr:nth-child(even):hover {
+  background-color: #f1f3f4;
+}
+
+@media (max-width: 768px) {
+  .usuarios-table {
+    font-size: 14px;
+  }
+
+  .usuarios-table th,
+  .usuarios-table td {
+    padding: 8px 10px;
+  }
+  
+  .table-info {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .usuarios-table th,
+  .usuarios-table td {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+}
